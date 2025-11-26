@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PsychSpirit — Psychology, Mind & Spirit</title>
+  <meta name="description" content="PsychSpirit explores psychology and spirituality—practical mental health tools, mindful living, and soulful growth for modern life." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#fbfdff;--card:#ffffff;--accent:#6b4cff;--muted:#556170;--radius:12px;--maxw:980px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#f7f8ff 0%,var(--bg)100%);color:#071026}
+    .wrap{max-width:var(--maxw);margin:32px auto;padding:20px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:0 12px 36px rgba(7,16,38,0.06);overflow:hidden}
+    header{padding:28px 26px;border-bottom:1px solid #eef4fb;display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#8a5cff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    h1{font-size:1.35rem;margin:0}
+    .tag{color:var(--muted);font-size:13px}
+    main{display:grid;grid-template-columns:1fr 320px;gap:28px;padding:26px}
+    @media(max-width:920px){main{grid-template-columns:1fr;padding:18px} .meta{display:none}}
+    article{line-height:1.7}
+    .lead{color:#0b1220;margin:8px 0 16px;font-size:1.05rem}
+    h2{color:var(--accent);margin-top:18px}
+    h3{margin:12px 0 6px}
+    p{margin:0 0 12px}
+    ul{margin:8px 0 16px;padding-left:18px}
+    .aside-card{position:sticky;top:22px;background:linear-gradient(#fff,#fbfdff);padding:16px;border-radius:10px;border:1px solid #eef4fb;box-shadow:0 8px 24px rgba(7,16,38,0.04)}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 12px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--accent);color:#fff}
+    .small{font-size:13px;color:var(--muted)}
+    .quote{background:#f6f7ff;border-left:4px solid #d8ccff;padding:12px;border-radius:8px;margin:12px 0}
+    footer{padding:18px 26px;border-top:1px solid #eef4fb;font-size:13px;color:var(--muted);display:flex;justify-content:space-between}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="article" aria-labelledby="ps-title">
+      <header>
+        <div class="logo">PS</div>
+        <div>
+          <h1 id="ps-title"><a href="https//www.psychspirit.com/">PsychSpirit</a> — Psychology, Mind & Spirit</h1>
+          <div class="tag">Integrating evidence-based psychology with mindful, soulful living</div>
+        </div>
+        <div style="margin-left:auto;text-align:right" class="meta small">
+          <div>By PsychSpirit Team</div>
+          <div>Updated: Nov 2025</div>
+        </div>
+      </header>
+
+      <main>
+        <article>
+          <p class="lead">PsychSpirit explores the intersection of modern psychology and timeless spiritual practices—bringing practical mental health tools, mindful living techniques, and soulful reflection to readers who want evidence-based help and heartful meaning in equal measure.</p>
+
+          <h2>What PsychSpirit Offers</h2>
+          <p>At the heart of PsychSpirit is a balanced approach: clinical insight meets contemplative practice. We publish articles, guided exercises, and interviews that translate research into usable steps for everyday life. From cognitive strategies to emotional regulation, and from meditation to values-based living, our content supports mental wellbeing and deeper purpose.</p>
+
+          <h2>Core Areas</h2>
+          <ul>
+            <li><strong>Mental Health Essentials:</strong> Accessible explainers on depression, anxiety, trauma and resilience.</li>
+            <li><strong>Mindfulness & Wellbeing:</strong> Practical meditations, DBT/ACT-informed exercises, and habit-building guides.</li>
+            <li><strong>Spirit & Meaning:</strong> Essays and reflections on meaning, grief, gratitude, and growth across traditions.</li>
+            <li><strong>Tools & Courses:</strong> Podcasts, downloadable worksheets, and short online courses for personal development.</li>
+          </ul>
+
+          <div class="quote">“PsychSpirit helps you think clearly and live with heart—science-informed practices for real life.”</div>
+
+          <h2>Who Should Read PsychSpirit?</h2>
+          <p>PsychSpirit is for curious minds—students, clinicians, and anyone seeking better mental health and richer meaning. Whether you want quick tools for daily stress, in-depth articles on psychological science, or gentle spiritual prompts, you’ll find content that respects both evidence and experience.</p>
+
+          <h2>Why It Matters</h2>
+          <p>In a world of constant distraction, PsychSpirit offers clarity. By blending rigorous <a href="https://psychsprit.com">psychological</a> insight with practices that nurture the spirit, we help readers build habits that last—improving sleep, focus, relationships, and overall life satisfaction.</p>
+
+          <div style="margin-top:14px"><button class="btn btn-primary" onclick="location.href='#explore'">Explore Articles & Courses</button></div>
+        </article>
+
+        <aside>
+          <div class="aside-card" role="complementary">
+            <h4 style="margin-top:0">Quick Links</h4>
+            <ul>
+              <li><a href="#">Latest Articles</a></li>
+              <li><a href="#">DBT Mindfulness Course</a></li>
+              <li><a href="#">Podcast Episodes</a></li>
+              <li><a href="#">Free Worksheets</a></li>
+            </ul>
+            <div class="divider" style="height:1px;background:#eef4fb;margin:12px 0"></div>
+            <h4>Subscribe</h4>
+            <p class="small">Get weekly practical tips and free DBT resources emailed to you.</p>
+            <div style="margin-top:8px"><button class="btn btn-primary" onclick="alert('Subscribed (demo)')">Subscribe Free</button></div>
+          </div>
+        </aside>
+      </main>
+
+      <footer>
+        <div>© PsychSpirit • Mindful psychology for modern life</div>
+        <div class="small">Need help? <a href="#contact">Contact us</a></div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
